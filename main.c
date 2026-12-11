@@ -1,5 +1,5 @@
 /*
- * DE TAI 14 - QUAN LY VA XU LY DON HANG
+ * DE TAI 14 - QUAN LY VA XU LY DON HANG     // cường vào sửa 
  */
 #include <errno.h>
 #include <limits.h>
@@ -11,7 +11,7 @@
 #define MAX_CUSTOMER_ID 80
 #define MAX_TIME 16
 
-typedef enum {// trạng thái đơn
+typedef enum {// trạng thái đơn 
     STATUS_PENDING,// đang chờ xử lý
     STATUS_PROCESSED,// đã xử lý
     STATUS_CANCELED// đã hủy
